@@ -1,0 +1,5 @@
+{
+  "name": "Thesepath Rider App",
+  "description": "The rider-facing application for the Thesepath logistics platform. Riders can find, accept, and complete delivery jobs, and manage their earnings and wallet.",
+  "requestFramePermissions": []
+}
